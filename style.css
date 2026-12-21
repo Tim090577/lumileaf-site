@@ -1,0 +1,14 @@
+/* 草稿樣式：設計定案前先用系統樣式，名稱、配色之後換。 */
+:root { --ink: #1d1d1f; --sub: #6e6e73; --line: #d1d1d6; --bg: #f5f5f7; --card: #fff; --accent: #0a7ea4; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 24px 16px 56px; }
+h1 { font-size: 1.55em; margin: .4em 0 .6em; line-height: 1.3; }
+h2 { font-size: 1.12em; margin-top: 1.9em; padding-bottom: .2em; border-bottom: 1px solid var(--line); }
+h3 { font-size: 1.02em; margin: 1.3em 0 .2em; }
+p, li { margin: .35em 0; }
+.note { background: #e8f2f6; padding: 8px 12px; border-radius: 8px; color: #24525f; }
+.lead { font-weight: 600; }
+.card { background: var(--card); border-radius: 12px; padding: 4px 16px 12px; margin: 14px 0; box-shadow: 0 0 0 1px var(--line); }
+a { color: var(--accent); }
+footer { margin-top: 36px; color: var(--sub); font-size: .9em; }
